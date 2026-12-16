@@ -1,0 +1,6 @@
+INFO Application started
+ERROR Database connection failed
+WARNING High CPU utilization
+INFO Database connected
+ERROR Payment service unavailable
+WARNING High memory utilization
