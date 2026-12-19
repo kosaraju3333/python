@@ -19,6 +19,10 @@ if not (source_path.exists() and source_path.is_file()):
     sys.stderr.write("ERROR: Either sorce path is not valid or the source path is not a file")
     sys.exit(1)
 
+if not dest_path.is_dir():
+    sys.stderr.write("ERROR: Invalid destination directory.\n")
+    sys.exit(1)
+
 file_name = source_path.name
 dest_file = Path(dest_path/file_name)
 
